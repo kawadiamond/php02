@@ -1,0 +1,26 @@
+# 環境設定・秘密情報
+.env
+.env.*
+config.local.php
+.htpasswd
+gen.php
+
+# コピーしたファイル
+*コピー*
+* copy*
+
+# 依存パッケージ
+/vendor/
+/node_modules/
+
+# ログ・一時ファイル
+*.log
+*.tmp
+*.bak
+
+# エディタ・OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

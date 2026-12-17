@@ -1,0 +1,7 @@
+# 設定ファイル（config*.php）へのブラウザからの直接アクセスを禁止
+<FilesMatch "^config.*\.php$">
+  Require all denied
+</FilesMatch>
+
+# ファイル一覧（ディレクトリインデックス）の自動表示を禁止
+Options -Indexes
